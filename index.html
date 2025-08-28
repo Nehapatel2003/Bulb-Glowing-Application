@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb-Glowing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="bulb-container">
+        <div class="wire"></div>
+        <div class="wire-conection"></div>
+        <div class="socket-top"></div>
+        <div class="socket-bottom"></div>
+        <div class="socket-back"></div>
+        <div class="bulb-top"></div>
+        <div class="bulb-bottom"></div>
+    </div>
+
+    <div class="switch-container">
+        <div class="switch-cover">
+            <div class="screw"></div>
+            <div class="switch"></div>
+            <div class="screw"></div>
+        </div>
+    </div>
+
+
+    <script>
+        let btn = document.querySelector(".switch")
+        let upperbulb = document.querySelector(".bulb-top")
+        let lowerbulb = document.querySelector(".bulb-bottom")
+        // let isOpen = false;
+        // btn.addEventListener("click",function(){
+        //     if(isOpen){
+        //         btn.classList.remove("on");
+        //         upperbulb.classList.remove("bulb-on")
+        //         lowerbulb.classList.remove("bulb-on")
+        //     }else{
+        //         btn.classList.add("on");
+        //         upperbulb.classList.add("bulb-on")
+        //         lowerbulb.classList.add("bulb-on")
+        //     }
+        //     isOpen = !isOpen
+        // })  
+
+        // *************toggle method ********************
+        btn.addEventListener("click", function() {
+    btn.classList.toggle("on");
+    upperbulb.classList.toggle("bulb-on");
+    lowerbulb.classList.toggle("bulb-on");
+});
+
+    </script>
+</body>
+</html>
